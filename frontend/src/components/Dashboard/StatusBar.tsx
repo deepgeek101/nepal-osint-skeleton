@@ -60,6 +60,7 @@ const StatusClock = memo(function StatusClock() {
 
   const formatTime = (date: Date) => {
     return date.toLocaleTimeString('en-GB', {
+      timeZone: 'Asia/Kathmandu',
       hour: '2-digit',
       minute: '2-digit',
       second: '2-digit',
@@ -69,6 +70,7 @@ const StatusClock = memo(function StatusClock() {
 
   const formatDate = (date: Date) => {
     return date.toLocaleDateString('en-GB', {
+      timeZone: 'Asia/Kathmandu',
       day: '2-digit',
       month: 'short',
       year: 'numeric',
@@ -81,7 +83,7 @@ const StatusClock = memo(function StatusClock() {
       <span className="status-value" style={{ color: 'var(--bloomberg-orange)', fontWeight: 600 }}>
         {formatTime(time)}
       </span>
-      <span className="status-label">{time.toLocaleTimeString('en-US', { timeZoneName: 'short' }).split(' ').pop()}</span>
+      <span className="status-label">NST</span>
     </div>
   );
 });
